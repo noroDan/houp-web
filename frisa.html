@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://houp.mx/frisa">
   <meta property="og:title" content="Camino hacia mis metas · Curso para becarios Frisa">
-  <meta property="og:description" content="Cuatro sábados para salir con tu plan a 90 días. Del 16 de enero al 6 de febrero de 2027, sin costo. Regístrate en un minuto.">
+  <meta property="og:description" content="Llegas con una idea y sales con un plan y un socio de metas. Cuatro sábados, del 16 de enero al 6 de febrero de 2027. Sin costo. Regístrate en un minuto.">
   <meta property="og:image" content="https://houp.mx/img/og/og-frisa.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -57,12 +57,13 @@
     .btn-sec:hover{background:var(--blanco);color:var(--negro)}
 
     /* Encabezado */
-    .top{display:flex;align-items:center;justify-content:space-between;padding-top:1.1rem;padding-bottom:.4rem;color:var(--blanco)}
-    .top img{height:3.6rem;width:auto;mix-blend-mode:lighten}
-    .top span{font-family:var(--t);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gris-c)}
-
+    .top{display:flex;align-items:center;gap:1.1rem;margin-bottom:clamp(2rem,6vw,3.2rem)}
+    .top i{width:1px;height:2.2rem;background:#4a4a4a}
+    .top .l-frisa{height:1.9rem;width:auto}
+    .top .l-houp{height:3.6rem;width:auto;mix-blend-mode:lighten}
+    
     /* Hero */
-    .hero{color:var(--blanco);padding:clamp(2rem,7vw,4.5rem) 0 clamp(2.6rem,7vw,4.5rem)}
+    .hero{color:var(--blanco);padding:1.2rem 0 clamp(2.6rem,7vw,4.5rem);background:linear-gradient(rgba(14,14,14,.82),rgba(14,14,14,.82)),url(img/fotos/fundacion-frisa-becarios-auditorio.webp) center 35%/cover no-repeat}
     h1{font-size:clamp(2rem,7.6vw,3.9rem);line-height:1.04;font-weight:800;letter-spacing:-.02em;max-width:17ch;text-wrap:balance}
     .hero p.sub{font-size:clamp(1.08rem,2.6vw,1.3rem);color:#dcdcdc;max-width:35rem;margin:1.2rem 0 1.6rem}
     .hero p.sub b{color:var(--blanco)}
@@ -128,6 +129,19 @@
     .cifra b{font-family:var(--t);font-size:1.9rem;font-weight:800;display:block;line-height:1}
     .cifra span{font-size:.95rem;color:#cfcfcf}
 
+    /* Lo básico */
+    .basico{display:grid;gap:.7rem;margin-top:1.5rem}
+    .b{background:var(--blanco);border-radius:1rem;padding:1.05rem 1.15rem;border-top:3px solid var(--cyan)}
+    .b span{font-family:var(--t);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+    .b b{font-family:var(--t);font-size:1.12rem;font-weight:800;display:block;margin:.2rem 0 .15rem;line-height:1.2}
+    .b p{font-size:.98rem;line-height:1.35;color:#333}
+    .vive{display:grid;gap:1.6rem;align-items:center}
+    .vive img{border-radius:1.2rem;width:100%;height:auto;max-height:26rem;object-fit:cover;filter:brightness(.72)}
+    .quien{margin-top:clamp(2.6rem,8vw,4.5rem)}
+    .pedimos{margin-top:1.8rem;background:var(--negro);color:var(--blanco);border-radius:1.1rem;padding:1.2rem 1.3rem;max-width:40rem}
+    .pedimos h3{font-size:1.05rem;font-weight:800;color:var(--cyan);margin-bottom:.3rem}
+    .pedimos p{color:#e2e2e2}
+
     /* Preguntas */
     details{background:var(--blanco);border-radius:1rem;padding:0 1.2rem;margin-top:.6rem}
     summary{font-family:var(--t);font-weight:700;font-size:1rem;padding:1.05rem 2rem 1.05rem 0;cursor:pointer;list-style:none;position:relative;line-height:1.3}
@@ -174,67 +188,65 @@
     .barra .btn{padding:.75rem 1.2rem;font-size:.92rem;white-space:nowrap}
     .barra.fuera{transform:translateY(110%)}
 
+    @media(min-width:960px){.basico{grid-template-columns:repeat(4,1fr)}}
     @media(min-width:720px){
       .datos{grid-template-columns:repeat(3,1fr)}
       .dato{grid-template-columns:1fr;align-content:start}
       .dato b{grid-row:auto;font-size:2.2rem}
-      .llevas,.ses{grid-template-columns:1fr 1fr}
-      .pasos{grid-template-columns:1fr 1fr;gap:1.2rem 2rem}
+      .llevas,.ses,.basico{grid-template-columns:1fr 1fr}
+      .vive{grid-template-columns:1.15fr .85fr;gap:2.6rem}
+
       .cifras{max-width:34rem}
-      .top img{height:4.2rem}
+      .top .l-houp{height:4.4rem}.top .l-frisa{height:2.4rem}.top i{height:2.8rem}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.barra{transition:none}}
   </style>
 </head>
 <body>
 
-  <header class="w top">
-    <img src="img/logos/fundacion-fondo-negro-recorte.png" alt="Fundación HOUP" width="600" height="500">
-    <span>Becarios Frisa · 2027</span>
-  </header>
-
   <main>
     <section class="hero">
       <div class="w">
-        <p class="eye">Camino hacia mis metas · Curso sin costo</p>
-        <h1>Cuatro sábados para pasar de «quiero lograrlo» a <em>un plan con tu nombre.</em></h1>
-        <p class="sub">Camino hacia mis metas es el curso de Fundación HOUP para becarios Frisa: mentalidad de crecimiento, metas con propósito y un plan de acción a 90 días. Del 16 de enero al 6 de febrero de 2027. <b>Sin costo.</b></p>
-        <div class="cta">
-          <a class="btn" href="#registro">Registrarme →</a>
-          <a class="btn btn-sec" href="#sesiones">Ver las 4 sesiones</a>
+        <div class="top">
+          <img class="l-houp" src="img/logos/fundacion-fondo-negro-recorte.png" alt="Fundación HOUP" width="600" height="500">
+          <i aria-hidden="true"></i>
+          <img class="l-frisa" src="img/logos/frisa.png" alt="Frisa" width="900" height="236">
         </div>
-        <div class="chips">
-          <span class="chip"><b>4</b> sábados seguidos</span>
-          <span class="chip"><b>2</b> presenciales + <b>2</b> en Zoom</span>
-          <span class="chip">Eliges tu horario en el registro</span>
-          <span class="chip">Manual y kit de materiales incluidos</span>
+        <p class="eye">Camino hacia mis metas · Curso sin costo para becarios Frisa</p>
+        <h1>Llegas con una idea. <em>Sales con un plan y un socio de metas.</em></h1>
+        <p class="sub">Cuatro sábados para trabajar tu mentalidad de crecimiento, darle propósito a tus metas y escribir tu plan de acción a 90 días. <b>Aprendes haciendo y platicando en grupo.</b></p>
+        <div class="cta">
+          <a class="btn" href="#registro">Registrarme · toma 1 minuto →</a>
+          <a class="btn btn-sec" href="#sesiones">Ver sábado por sábado</a>
         </div>
       </div>
     </section>
 
     <section class="claro">
       <div class="w">
-        <p class="eye">Para quién es</p>
-        <h2>Es para ti si…</h2>
-        <ul class="lista">
-          <li>Tienes una meta en mente y quieres un plan concreto para llegar a ella.</li>
-          <li>Quieres herramientas para los días en que la escuela, el trabajo o la presión pesan más.</li>
-          <li>Quieres tener claro para qué quieres lo que quieres, además de graduarte o conseguir trabajo.</li>
-          <li>Te interesa conocer a otros becarios y avanzar acompañado.</li>
-        </ul>
+        <p class="eye">Lo básico</p>
+        <h2>¿Puedo ir? Esto es lo que necesitas saber</h2>
+        <div class="basico">
+          <div class="b"><span>Cuándo</span><b>4 sábados seguidos</b><p>16, 23 y 30 de enero y 6 de febrero de 2027.</p></div>
+          <div class="b"><span>Cómo</span><b>2 presenciales + 2 en Zoom</b><p>El primero y el último son presenciales. Los de en medio, desde tu casa.</p></div>
+          <div class="b"><span>Cuánto tiempo</span><b>8 horas en total</b><p>2 h 30 cada sesión presencial y 1 h 30 cada sesión en Zoom.</p></div>
+          <div class="b"><span>Costo</span><b>Sin costo</b><p>Incluye tu manual impreso y un kit de materiales.</p></div>
+        </div>
+        <p class="nota">El horario lo eliges al registrarte. La sede de las sesiones presenciales te la confirmamos por WhatsApp.</p>
       </div>
     </section>
 
+
     <section class="oscuro">
       <div class="w">
-        <p class="eye">Lo que te llevas</p>
-        <h2>Sales de cada sesión con <em>algo tuyo en la mano</em></h2>
-        <p class="intro">Cada herramienta se suma a la siguiente. Al terminar tienes las cuatro.</p>
+        <p class="eye">Con qué sales</p>
+        <h2>Cada sábado te llevas <em>algo escrito por ti</em></h2>
+        <p class="intro">Cada herramienta se suma a la siguiente. El último sábado sales con tu plan y con alguien que te acompaña a cumplirlo.</p>
         <div class="llevas">
-          <div class="llevo"><span class="num">SESIÓN 01</span><h3>Tu mapa de zonas</h3><p>Dónde estás hoy entre confort, aprendizaje y estrés, y qué reto quieres tomar.</p></div>
-          <div class="llevo"><span class="num">SESIÓN 02</span><h3>Tus frases para reencuadrar</h3><p>Qué te dices cuando te equivocas y cómo cambiarlo por algo que te acerque a tu meta.</p></div>
-          <div class="llevo"><span class="num">SESIÓN 03</span><h3>Tu Ikigai y tu tablero de visión</h3><p>Lo que amas, lo que se te da, lo que el mundo necesita y por lo que te pueden pagar, en una sola imagen.</p></div>
-          <div class="llevo"><span class="num">SESIÓN 04</span><h3>Tu plan a 90 días y un socio de metas</h3><p>Un plan de acción propio y un compañero que te acompaña a cumplirlo durante los siguientes tres meses.</p></div>
+          <div class="llevo"><span class="num">SÁBADO 1</span><h3>Tu mapa de zonas</h3><p>Dónde estás hoy entre confort, aprendizaje y estrés, y qué reto quieres tomar.</p></div>
+          <div class="llevo"><span class="num">SÁBADO 2</span><h3>Tus frases para reencuadrar</h3><p>Qué te dices cuando te equivocas y cómo cambiarlo por algo que te acerque a tu meta.</p></div>
+          <div class="llevo"><span class="num">SÁBADO 3</span><h3>Tu Ikigai y tu tablero de visión</h3><p>Lo que amas, lo que se te da, lo que el mundo necesita y por lo que te pueden pagar, en una sola imagen.</p></div>
+          <div class="llevo"><span class="num">SÁBADO 4</span><h3>Tu plan a 90 días y tu socio de metas</h3><p>Un plan de acción propio y un compañero del grupo que te acompaña a cumplirlo durante los siguientes tres meses. Tú haces lo mismo por él.</p></div>
         </div>
         <p class="manual"><b>Incluye tu manual impreso y un kit de materiales.</b> En el manual escribes tus reflexiones de cada sesión y ahí queda tu avance. El kit se entrega en la primera sesión.</p>
       </div>
@@ -242,8 +254,8 @@
 
     <section class="claro" id="sesiones">
       <div class="w">
-        <p class="eye">Las cuatro sesiones</p>
-        <h2>Cuatro sábados seguidos, del 16 de enero al 6 de febrero</h2>
+        <p class="eye">Sábado por sábado</p>
+        <h2>Cuatro sesiones, un solo camino</h2>
         <div class="ses">
           <article class="s">
             <div class="s-top"><span class="fecha">Sáb 16 de enero</span><span class="modo">Presencial · 2 h 30</span></div>
@@ -280,23 +292,48 @@
 
     <section class="oscuro">
       <div class="w">
-        <p class="eye">Cómo se vive</p>
-        <h2>Una sesión HOUP <em>se hace, se platica y se escribe</em></h2>
-        <div class="pasos">
-          <div class="paso"><div><h3>Atención plena</h3><p>Unos minutos para llegar y bajar el ritmo.</p></div></div>
-          <div class="paso"><div><h3>Dinámica</h3><p>Primero lo vives con el grupo: retos en equipo o conversación en grupos pequeños.</p></div></div>
-          <div class="paso"><div><h3>Contenido y herramientas</h3><p>Le ponemos nombre a lo que pasó, con base en psicología positiva.</p></div></div>
-          <div class="paso"><div><h3>Reflexión escrita</h3><p>Lo aterrizas en tu manual, con tus palabras.</p></div></div>
+        <div class="vive">
+          <div>
+            <p class="eye">Cómo se vive</p>
+            <h2>Aquí se aprende <em>haciendo, platicando y escribiendo</em></h2>
+            <div class="pasos">
+              <div class="paso"><div><h3>Llegas y bajas el ritmo</h3><p>Unos minutos de atención plena para empezar.</p></div></div>
+              <div class="paso"><div><h3>Lo vives con el grupo</h3><p>Un reto en equipo o una conversación en grupos pequeños.</p></div></div>
+              <div class="paso"><div><h3>Le ponemos nombre</h3><p>Contenido y herramientas de psicología positiva sobre lo que acaba de pasar.</p></div></div>
+              <div class="paso"><div><h3>Lo escribes</h3><p>Lo aterrizas en tu manual, con tus palabras.</p></div></div>
+            </div>
+          </div>
+          <img src="img/fotos/fundacion-frisa-becarios-sesion.webp" alt="Becarios Frisa durante una sesión" width="1100" height="1237">
         </div>
-        <div class="cifras">
-          <div class="cifra"><b>12</b><span>años de Fundación HOUP trabajando bienestar con jóvenes</span></div>
-          <div class="cifra"><b>643</b><span>estudiantes acompañados cada semana en Nuevo León</span></div>
+
+        <div class="quien">
+          <p class="eye">Quién lo imparte</p>
+          <h2>Fundación HOUP, <em>con el apoyo de Frisa</em></h2>
+          <p class="intro">En HOUP llevamos 12 años trabajando bienestar con jóvenes: en el salón, con dinámicas y con medición. Hoy acompañamos cada semana a 643 estudiantes en secundarias públicas de Nuevo León. Este curso lo traemos a los becarios de Frisa.</p>
+          <div class="cifras">
+            <div class="cifra"><b>12</b><span>años trabajando bienestar con jóvenes</span></div>
+            <div class="cifra"><b>643</b><span>estudiantes acompañados cada semana</span></div>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="claro">
       <div class="w">
+        <p class="eye">Para quién es</p>
+        <h2>Es para ti si…</h2>
+        <ul class="lista">
+          <li>Tienes una meta en mente y quieres un plan concreto para llegar a ella.</li>
+          <li>Quieres herramientas para los días en que la escuela, el trabajo o la presión pesan más.</li>
+          <li>Quieres tener claro para qué quieres lo que quieres, además de graduarte o conseguir trabajo.</li>
+          <li>Quieres conocer a otros becarios y avanzar acompañado.</li>
+        </ul>
+        <div class="pedimos">
+          <h3>Qué te pedimos</h3>
+          <p>Estar en los cuatro sábados, tener la cámara encendida en las sesiones de Zoom y participar con tu grupo. Tu socio de metas cuenta contigo.</p>
+        </div>
+
+        <div style="padding-top:clamp(2.4rem,7vw,4rem)"></div>
         <p class="eye">Preguntas</p>
         <h2>Dudas rápidas</h2>
         <div style="margin-top:1.4rem;max-width:44rem">
@@ -310,7 +347,7 @@
 
         <div id="registro" style="padding-top:clamp(2.4rem,7vw,4rem)">
           <p class="eye">Registro</p>
-          <h2>Regístrate y elige tu horario</h2>
+          <h2>Regístrate y elige tu horario. Toma un minuto.</h2>
           <p class="intro">Con lo que respondan definimos hora y sede. Te confirmamos por WhatsApp.</p>
 
           <div class="form">
